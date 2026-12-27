@@ -3,6 +3,7 @@ import { Homepage } from './Homepage'
 import { Registrationpage } from './Registrationpage'
 import { Loginpage } from './Loginpage'
 import { OpenNewAccount } from './OpenNewAccount'
+import { Customercarelogo } from './Customercarelogo'
 
 export class POManager
 {
@@ -11,6 +12,7 @@ export class POManager
     private registerpage:Registrationpage
     private loginpage:Loginpage
     private opennewaccount:OpenNewAccount
+    private customercarelogo:Customercarelogo
 
     constructor(page:Page)
     {
@@ -19,6 +21,8 @@ export class POManager
         this.registerpage=new Registrationpage(this.page)
         this.loginpage=new Loginpage(this.page)
         this.opennewaccount=new OpenNewAccount(this.page)
+        this.customercarelogo=new Customercarelogo(this.page)
+
     }
 
     getHomepage():Homepage
@@ -39,5 +43,10 @@ export class POManager
     getOpenNewAccount():OpenNewAccount
     {
         return this.opennewaccount
+    }
+
+    getCustomercarelogo():Customercarelogo
+    {
+        return this.customercarelogo
     }
 }
